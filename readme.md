@@ -6,7 +6,7 @@ Aplicativo de adoção de animais, feito em React Native (Expo) com Firebase. Pe
 
 ## Como rodar
 
-Requer [Node.js 18](https://nodejs.org/).
+Requer [Node.js](https://nodejs.org/) 18 ou mais novo (testado no 18 e no 24).
 
 ```bash
 git clone https://github.com/ciriatico/MEAW.git
@@ -15,7 +15,9 @@ npm install
 npm run web
 ```
 
-O app abre no navegador. O projeto usa o Expo SDK 48, que o Expo Go atual não suporta mais; para rodar no celular, use um emulador com a versão do Expo Go para o SDK 48 ou atualize o SDK.
+Abra `http://localhost:19006` no navegador, se ele não abrir sozinho.
+
+O projeto usa o Expo SDK 48, que o Expo Go atual não suporta mais; para rodar no celular, use um emulador com a versão do Expo Go para o SDK 48 ou atualize o SDK.
 
 O login e os dados dependem do projeto Firebase original. Para usar o seu, troque as configurações em `firebase.js`.
 
