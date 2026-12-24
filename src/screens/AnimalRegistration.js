@@ -3,7 +3,7 @@ import { View, Text, TouchableOpacity } from "react-native";
 import { AddAnimal } from "../../firebase";
 
 import SimpleButton from "../components/SimpleButton";
-import CheckBox from "@react-native-community/checkbox";
+import CheckBox from "expo-checkbox";
 import UserInput from "../components/UserInput";
 import { Divider, Button } from "react-native-paper";
 import {
